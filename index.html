@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Toko Slamet Jaya Tani – Solusi Pertanian Masa Kini</title>
+<meta name="claude:search" content="Toko pertanian online Slamet Jaya Tani dengan tampilan seperti aplikasi HP serba hijau. Pelanggan menelusuri pupuk, obat tanaman, benih sayur, alat tani, perlengkapan kebun dan hasil bumi, memasukkan ke keranjang, lalu checkout lewat WhatsApp. Mirip aplikasi marketplace.">
+<meta name="theme-color" content="#74B72E">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>
+tailwind.config={theme:{extend:{fontFamily:{sans:['"Plus Jakarta Sans"','sans-serif']},colors:{brand:{DEFAULT:'#74B72E',dark:'#5E9B1F',lime:'#A3E635'}},boxShadow:{soft:'0 4px 20px rgba(0,0,0,.04)',card:'0 8px 24px rgba(116,183,46,.12)',float:'0 10px 30px rgba(0,0,0,.10)'}}}}
+</script>
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+.no-scrollbar::-webkit-scrollbar{display:none}.no-scrollbar{-ms-overflow-style:none;scrollbar-width:none}
+.fade-in{animation:f .28s ease-out forwards}@keyframes f{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+body{background:linear-gradient(135deg,#E8F5E9,#DCFCE7 50%,#F1F8E9);min-height:100vh;-webkit-tap-highlight-color:transparent}
+.app-shell{width:100%;max-width:430px;min-height:100vh;background:#fff;position:relative;overflow-x:hidden}
+@media(min-width:640px){.app-shell{min-height:844px;height:88vh;max-height:900px;border-radius:36px;border:8px solid #1F2937;box-shadow:0 25px 60px rgba(45,90,39,.18);display:flex;flex-direction:column;overflow:hidden}.app-scroll-area{flex:1;overflow-y:auto}}
+</style>
+</head>
+<body class="flex items-center justify-center sm:p-6 font-sans text-slate-800">
+<div id="app" class="app-shell">
+<div id="main-scroll" class="app-scroll-area h-full overflow-y-auto no-scrollbar pb-28 relative">
+
+<!-- ONBOARDING -->
+<section id="view-onboarding" class="min-h-full flex flex-col justify-between bg-gradient-to-b from-[#F4FCE3] via-white to-[#E8F5E9] p-6 pt-10 pb-8 fade-in">
+ <div class="flex justify-between text-xs font-bold text-slate-700 px-2"><span>09:41</span><span>📶 🔋</span></div>
+ <div class="relative flex items-center justify-center my-8 h-72">
+  <svg class="absolute inset-0 w-full h-full opacity-70" viewBox="0 0 300 280" fill="none"><path d="M40 80C120 10 220 20 240 120" stroke="#74B72E" stroke-width="3" stroke-linecap="round"/><path d="M260 190C180 260 80 250 50 150" stroke="#84CC16" stroke-width="3" stroke-linecap="round"/></svg>
+  <div class="w-48 h-48 rounded-full bg-gradient-to-br from-[#A3E635] to-[#65A30D] p-2 shadow-xl z-10 border-4 border-white"><div class="w-full h-full rounded-full bg-emerald-50 flex flex-col items-center justify-center"><span class="text-6xl mb-1">🌾</span><span class="text-[11px] font-bold text-emerald-800 bg-emerald-100 px-2.5 py-0.5 rounded-full">Panen Melimpah</span></div></div>
+  <div class="w-24 h-24 rounded-full bg-[#BEF264] border-4 border-white shadow-lg absolute top-2 right-4 z-20 flex items-center justify-center text-4xl">🧪</div>
+  <div class="w-20 h-20 rounded-full bg-emerald-200 border-4 border-white shadow-lg absolute bottom-6 left-4 z-20 flex items-center justify-center text-3xl">🌱</div>
+ </div>
+ <div class="text-center px-2">
+  <div class="inline-flex items-center gap-1.5 bg-white px-3 py-1 rounded-full shadow-sm border border-emerald-100 mb-4"><span class="w-2 h-2 rounded-full bg-brand animate-pulse"></span><span class="text-xs font-bold text-slate-700">Toko Slamet Jaya Tani</span></div>
+  <h1 class="text-3xl font-extrabold text-slate-900 leading-tight tracking-tight">Solusi Pertanian <br><span class="inline-block mt-1">Masa </span><span class="inline-block bg-brand text-white px-3 py-0.5 rounded-xl shadow-sm -rotate-1">Kini</span></h1>
+  <p class="text-sm text-slate-500 mt-4 leading-relaxed max-w-xs mx-auto">Belanja pupuk, obat tanaman, benih sayur, alat tani, sampai hasil bumi langsung dari ponsel dengan mudah.</p>
+  <div class="flex items-center justify-center gap-2 my-6"><span class="w-6 h-2 rounded-full bg-brand"></span><span class="w-2 h-2 rounded-full bg-emerald-200"></span><span class="w-2 h-2 rounded-full bg-emerald-200"></span></div>
+  <button onclick="enterApp()" class="w-full bg-brand hover:bg-brand-dark active:scale-[0.98] transition-all text-white font-bold py-2.5 pl-6 pr-2.5 rounded-full shadow-card flex items-center justify-between"><span class="text-base mx-auto pl-6">Mulai Belanja</span><span class="w-11 h-11 rounded-full bg-white text-brand flex items-center justify-center text-2xl">›</span></button>
+ </div>
+</section>
+
+<!-- HOME -->
+<section id="view-home" class="hidden p-5 pt-6 fade-in">
+ <div class="flex items-center justify-between mb-5">
+  <button onclick="showView('onboarding')" aria-label="Kembali" class="w-10 h-10 rounded-full bg-slate-50 border border-slate-100 text-xl text-slate-600">‹</button>
+  <div class="text-center"><h2 class="text-lg font-extrabold text-slate-900 leading-none">Slamet Jaya Tani</h2><p class="text-[11px] font-medium text-brand mt-0.5">Kios Pertanian Lengkap</p></div>
+  <button onclick="toast('Stok & harga bisa dikonfirmasi lewat WhatsApp')" aria-label="Notifikasi" class="w-10 h-10 rounded-full bg-slate-50 border border-slate-100 relative">🔔<span class="w-2 h-2 bg-red-500 rounded-full absolute top-2.5 right-2.5 border border-white"></span></button>
+ </div>
+ <div class="flex items-center gap-2.5 mb-5">
+  <div class="flex-1 relative"><span class="absolute left-3.5 top-1/2 -translate-y-1/2 text-sm">🔍</span><input id="q" oninput="renderProducts()" placeholder="Cari pupuk, obat, benih, alat..." class="w-full bg-slate-50 border border-slate-200/80 rounded-full py-2.5 pl-10 pr-4 text-sm focus:outline-none focus:ring-2 focus:ring-brand/30 focus:border-brand"></div>
+  <button onclick="resetFilter()" aria-label="Reset filter" class="w-11 h-11 rounded-full bg-slate-50 border border-slate-200/80 hover:bg-brand hover:text-white">⚙️</button>
+ </div>
+ <div id="tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 mb-4"></div>
+ <div class="bg-gradient-to-r from-[#74B72E] to-[#5E9B1F] rounded-3xl p-4 text-white mb-5 shadow-card relative overflow-hidden">
+  <div class="relative z-10 max-w-[75%]"><span class="inline-block bg-white/20 text-[10px] font-bold px-2.5 py-0.5 rounded-full mb-1.5">PROMO MUSIM TANAM</span><h3 class="font-bold text-base leading-snug">Gratis Ongkir Lokal*</h3><p class="text-[11px] text-emerald-50 mt-1">Min. belanja Rp150.000 untuk area sekitar toko.</p></div>
+  <span class="text-6xl absolute -right-2 -bottom-2">🚜</span>
+ </div>
+ <div class="flex items-center justify-between mb-3"><h3 class="font-bold text-slate-900 text-sm">Produk Pilihan</h3><span id="cnt" class="text-xs font-medium text-slate-400"></span></div>
+ <div id="plist" class="space-y-3.5"></div>
+ <p class="text-[11px] text-slate-400 text-center mt-5">Harga &amp; stok contoh, sesuaikan dengan data toko.</p>
+</section>
+
+<section id="view-detail" class="hidden p-5 pt-6 fade-in"><div id="dc"></div></section>
+
+<section id="view-cart" class="hidden p-5 pt-6 fade-in">
+ <div class="flex items-center justify-between mb-5">
+  <button onclick="switchTab('home')" aria-label="Kembali" class="w-10 h-10 rounded-full bg-slate-50 border border-slate-100 text-xl">‹</button>
+  <h2 class="text-lg font-extrabold text-slate-900">Keranjang Belanja</h2>
+  <button onclick="clearCart()" class="text-xs font-bold text-red-500 px-2 py-1">Hapus</button>
+ </div>
+ <div id="cc"></div>
+</section>
+
+<section id="view-profile" class="hidden p-5 pt-6 fade-in">
+ <div class="flex items-center justify-between mb-5"><h2 class="text-lg font-extrabold text-slate-900">Profil Toko</h2><span class="text-xs font-bold bg-emerald-100 text-brand px-3 py-1 rounded-full">Buka</span></div>
+ <div class="bg-white rounded-3xl border border-slate-100 shadow-soft p-5 text-center mb-4">
+  <div class="w-20 h-20 rounded-3xl bg-gradient-to-br from-brand to-emerald-600 mx-auto flex items-center justify-center text-4xl shadow-card mb-3">🌾</div>
+  <h3 class="text-xl font-extrabold text-slate-900">Toko Slamet Jaya Tani</h3>
+  <p class="text-xs text-slate-500 mt-1">Pupuk, obat tanaman, benih sayur, alat tani, perlengkapan kebun &amp; hasil bumi</p>
+ </div>
+ <div class="space-y-3">
+  <div class="bg-slate-50 rounded-2xl p-4 flex gap-3.5"><span class="text-2xl">🕖</span><div><h4 class="text-sm font-bold">Jam Operasional</h4><p class="text-xs text-slate-500 mt-0.5">Setiap hari: 07.00 – 17.00 (sesuaikan)</p></div></div>
+  <div class="bg-slate-50 rounded-2xl p-4 flex gap-3.5"><span class="text-2xl">📍</span><div><h4 class="text-sm font-bold">Alamat Toko</h4><p class="text-xs text-slate-500 mt-0.5">[Isi alamat asli toko di sini]</p></div></div>
+  <div class="bg-slate-50 rounded-2xl p-4 flex gap-3.5"><span class="text-2xl">🚚</span><div><h4 class="text-sm font-bold">Antar Lokal</h4><p class="text-xs text-slate-500 mt-0.5">Bisa diantar ke rumah atau lahan sekitar toko, ongkir dikonfirmasi penjual.</p></div></div>
+ </div>
+ <a href="https://wa.me/6281234567890?text=Halo%20Toko%20Slamet%20Jaya%20Tani%2C%20saya%20ingin%20bertanya%20seputar%20produk." target="_blank" rel="noopener" class="mt-5 w-full bg-brand hover:bg-brand-dark text-white font-bold py-3.5 rounded-full shadow-card flex items-center justify-center gap-2">💬 Hubungi via WhatsApp</a>
+</section>
+</div>
+
+<nav id="nav" class="hidden fixed sm:absolute left-1/2 -translate-x-1/2 w-[92%] max-w-[390px] bg-white rounded-full shadow-float border border-slate-100 px-2.5 py-2 flex items-center justify-between z-40" style="bottom:calc(1rem + env(safe-area-inset-bottom,0px))"></nav>
+
+<div id="toast" class="fixed sm:absolute top-5 left-1/2 -translate-x-1/2 bg-slate-900/95 text-white text-xs font-semibold px-4 py-2.5 rounded-full shadow-lg z-50 transition-all duration-300 opacity-0 pointer-events-none flex items-center gap-2 whitespace-nowrap"><span class="w-2 h-2 rounded-full bg-brand-lime"></span><span id="tm"></span></div>
+
+<div id="modal" class="hidden fixed sm:absolute inset-0 bg-slate-900/50 backdrop-blur-sm z-50 flex items-center justify-center p-5">
+ <div class="bg-white rounded-3xl p-6 w-full max-w-sm text-center shadow-2xl fade-in">
+  <div class="w-16 h-16 rounded-full bg-emerald-100 mx-auto flex items-center justify-center text-3xl mb-4">✅</div>
+  <h3 class="text-lg font-extrabold text-slate-900">Pesanan Siap Dikirim!</h3>
+  <p class="text-xs text-slate-500 mt-2 leading-relaxed">Pesanan sudah disiapkan untuk WhatsApp Toko Slamet Jaya Tani. Terima kasih telah berbelanja!</p>
+  <div class="mt-5 space-y-2.5">
+   <a id="wal" href="#" target="_blank" rel="noopener" class="w-full bg-brand text-white font-bold py-3 rounded-full flex items-center justify-center text-sm shadow-card">Buka WhatsApp Sekarang</a>
+   <button onclick="closeModal()" class="w-full bg-slate-100 text-slate-700 font-bold py-3 rounded-full text-sm">Kembali ke Beranda</button>
+  </div>
+ </div>
+</div>
+</div>
+
+<script>
+const WA="6281234567890",$=i=>document.getElementById(i);
+const CAT={
+"Pupuk":["from-sky-100 to-blue-50","Gudang Utama • Siap Kirim","Taburkan atau kocorkan sesuai dosis pada kemasan, ulangi sekitar 2 minggu sekali."],
+"Obat Tanaman":["from-amber-100 to-yellow-50","Rak Obat • Original","Ikuti dosis pada kemasan, semprot pagi atau sore, pakai masker dan sarung tangan."],
+"Benih Sayur":["from-lime-100 to-emerald-50","Gudang Benih • Ready","Semai di media gembur dengan sinar matahari cukup, pindah tanam setelah bibit kuat."],
+"Alat Tani":["from-orange-100 to-amber-50","Rak Alat • Siap Pakai","Bersihkan setelah dipakai dan simpan di tempat kering agar awet."],
+"Perlengkapan":["from-purple-100 to-indigo-50","Gudang Utama • Ready","Simpan di tempat teduh dan kering supaya tidak cepat rusak."],
+"Hasil Bumi":["from-rose-100 to-pink-50","Panen Baru • Segar","Simpan di tempat kering dengan sirkulasi udara baik."]};
+const D=[
+["Pupuk","NPK Mutiara 16-16-16","Kemasan 1 Kg",22000,"💎",320,45,"Pupuk majemuk lengkap N-P-K untuk semua fase tanaman."],
+["Pupuk","Urea Non-Subsidi","Karung 5 Kg",45000,"🌾",210,30,"Nitrogen tinggi agar daun dan batang tumbuh hijau dan lebat."],
+["Pupuk","Phonska","Karung 5 Kg",52000,"🌿",180,28,"Pupuk NPK untuk padi, jagung, dan sayuran."],
+["Pupuk","TSP / SP-36","Karung 5 Kg",58000,"🪨",90,20,"Sumber fosfor untuk merangsang akar dan pembungaan."],
+["Pupuk","KCl (Kalium)","Karung 5 Kg",60000,"🧂",85,18,"Kalium untuk memperbesar buah dan menguatkan tanaman."],
+["Pupuk","Pupuk Kandang Fermentasi","Karung 25 Kg",35000,"🪴",150,40,"Menyuburkan tanah dan memperbaiki struktur media tanam."],
+["Pupuk","Pupuk Organik Cair","Botol 1 Liter",38000,"🧴",120,25,"Nutrisi cair siap kocor atau semprot daun."],
+["Obat Tanaman","Fungisida Antracol 70 WP","Pouch 250 g",48000,"🛡️",185,22,"Fungisida kontak untuk penyakit jamur pada cabai, tomat, dan bawang."],
+["Obat Tanaman","Fungisida Dithane M-45","Pouch 250 g",46000,"🍄",130,20,"Mencegah bercak daun, busuk, dan embun tepung."],
+["Obat Tanaman","Insektisida Regent 50 SC","Botol 100 ml",55000,"🧪",150,18,"Mengendalikan ulat, wereng, thrips, dan semut."],
+["Obat Tanaman","Insektisida Decis 25 EC","Botol 100 ml",42000,"🐛",140,24,"Racun kontak dan lambung untuk berbagai hama daun."],
+["Obat Tanaman","Herbisida Pembasmi Gulma","Botol 1 Liter",65000,"🌱",110,16,"Mengendalikan rumput liar di lahan dan pematang."],
+["Obat Tanaman","Moluskisida Anti Keong","Pouch 100 g",30000,"🐌",70,14,"Membasmi keong mas dan siput perusak tanaman."],
+["Benih Sayur","Benih Cabai Rawit","Sachet 10 g",30000,"🌶️",410,60,"Daya tumbuh tinggi, buah lebat dan pedas."],
+["Benih Sayur","Benih Cabai Merah Besar","Sachet 10 g",35000,"🫑",280,50,"Buah panjang dan merah mengkilap, cocok untuk dataran rendah."],
+["Benih Sayur","Benih Tomat","Sachet 5 g",28000,"🍅",260,45,"Buah besar dan tahan penyakit."],
+["Benih Sayur","Benih Terong Ungu","Sachet 10 g",20000,"🍆",120,40,"Produktif, buah licin dan panjang."],
+["Benih Sayur","Benih Timun","Sachet 10 g",18000,"🥒",160,40,"Panen cepat dengan buah renyah."],
+["Benih Sayur","Benih Kacang Panjang","Sachet 25 g",15000,"🫘",175,55,"Polong panjang dan tahan hujan."],
+["Benih Sayur","Benih Kangkung & Bayam","Sachet 25 g",12000,"🥬",520,70,"Panen 3–4 minggu, cocok untuk pemula."],
+["Benih Sayur","Benih Sawi Pakcoy","Sachet 10 g",14000,"🥗",190,50,"Tumbuh cepat dan daun tebal segar."],
+["Benih Sayur","Benih Jagung Hibrida NK212","Kemasan 1 Kg",115000,"🌽",98,15,"Tongkol besar, biji penuh, tahan kekeringan."],
+["Benih Sayur","Benih Padi Ciherang","Kemasan 5 Kg",68000,"🌾",140,25,"Hasil tinggi dan tahan wereng coklat."],
+["Alat Tani","Cangkul Baja","Gagang kayu",85000,"⛏️",120,20,"Baja kuat, gagang awet dan nyaman dipakai berjam-jam."],
+["Alat Tani","Sabit & Arit","Per buah",40000,"🌙",210,35,"Mata tajam, cocok untuk panen padi dan rumput."],
+["Alat Tani","Sprayer Manual 16 L","Tangki 16 liter",220000,"🧯",90,12,"Tangki besar, semprotan merata dan tahan lama."],
+["Alat Tani","Sprayer Elektrik 16 L","Baterai isi ulang",450000,"🔋",64,8,"Hemat tenaga, baterai tahan lama."],
+["Alat Tani","Garpu Tanah","Gagang kayu",75000,"🔱",60,14,"Untuk menggemburkan tanah dan membalik kompos."],
+["Alat Tani","Gunting Pangkas","Per buah",55000,"✂️",95,22,"Tajam dan presisi untuk pangkas ranting."],
+["Alat Tani","Sepatu Boot Karet","Ukuran 39–44",70000,"🥾",130,30,"Anti air dan lumpur, nyaman di sawah."],
+["Alat Tani","Caping Tani","Per buah",25000,"👒",85,40,"Ringan, melindungi dari panas dan hujan."],
+["Perlengkapan","Mulsa Plastik Hitam Perak","Rol 1 m x 100 m",420000,"🎞️",45,10,"Menekan gulma dan menjaga kelembapan tanah."],
+["Perlengkapan","Polybag Tanam","Isi 100 lembar",35000,"🛍️",200,60,"Untuk pembibitan dan tanam di pekarangan."],
+["Perlengkapan","Paranet 75%","Per meter",12000,"🏕️",70,50,"Peneduh agar tanaman tidak layu kena terik."],
+["Perlengkapan","Tali Rafia","Gulungan",8000,"🪢",160,80,"Untuk ajir, pengikat tanaman, dan keperluan kebun."],
+["Perlengkapan","Selang Air Kebun","Per meter",9000,"🚿",110,100,"Fleksibel dan tahan matahari."],
+["Hasil Bumi","Gabah Kering Giling (GKG)","Karung 10 Kg",82000,"🍚",260,40,"Kualitas pilihan, kadar air rendah, bersih."],
+["Hasil Bumi","Bawang Merah Brebes","Jaring 1 Kg",36000,"🧅",410,60,"Umbi padat, wangi tajam, tahan simpan."],
+["Hasil Bumi","Jagung Pipil Kering","Karung 10 Kg",65000,"🌽",120,30,"Jagung pipil kering untuk pakan atau olahan."]];
+const products=D.map((d,i)=>({id:i+1,category:d[0],name:d[1],weight:d[2],price:d[3],emoji:d[4],sold:d[5],stock:d[6],description:d[7],rating:(4.6+((i*7)%5)/10).toFixed(1),bg:CAT[d[0]][0],location:CAT[d[0]][1],usage:CAT[d[0]][2],badge:d[5]>=300?"Terlaris":d[6]<=12?"Stok Terbatas":"Ready"}));
+const categories=["Semua",...Object.keys(CAT)];
+let activeCategory="Semua",cart=[],tt;
+try{(JSON.parse(localStorage.getItem("sjt-cart")||"[]")).forEach(c=>{const p=products.find(x=>x.id==c.id);if(p&&c.qty>0)cart.push({...p,qty:c.qty})})}catch(e){}
+const rp=n=>"Rp"+n.toLocaleString("id-ID");
+function save(){try{localStorage.setItem("sjt-cart",JSON.stringify(cart.map(c=>({id:c.id,qty:c.qty}))))}catch(e){}}
+function toast(m){const t=$("toast");$("tm").textContent=m;t.classList.remove("opacity-0","pointer-events-none");clearTimeout(tt);tt=setTimeout(()=>t.classList.add("opacity-0","pointer-events-none"),2200)}
+function enterApp(){switchTab("home")}
+function showView(v){["onboarding","home","detail","cart","profile"].forEach(x=>$("view-"+x).classList.toggle("hidden",x!==v));$("nav").classList.toggle("hidden",v==="onboarding");$("main-scroll").scrollTop=0;window.scrollTo(0,0)}
+const NAV=[["home","🏠","Beranda"],["kategori","▦","Kategori"],["cart","🛒","Keranjang"],["profile","👤","Toko"]];
+function drawNav(tab){
+ const n=cart.reduce((s,i)=>s+i.qty,0);
+ $("nav").innerHTML=NAV.map(([k,ic,lb])=>{const on=k===tab;return `<button onclick="${k==="kategori"?"focusCategory()":`switchTab('${k}')`}" aria-label="${lb}" class="relative flex items-center gap-1.5 ${on?"px-4 bg-brand text-white shadow-sm":"px-3 text-slate-400"} py-2.5 rounded-full transition-all font-bold text-xs"><span class="text-base">${ic}</span>${on?`<span>${lb}</span>`:""}${k==="cart"&&n?`<span class="absolute -top-0.5 right-0 min-w-[18px] h-[18px] bg-red-500 text-white text-[10px] font-extrabold rounded-full flex items-center justify-center px-1 border-2 border-white">${n}</span>`:""}</button>`}).join("")}
+function switchTab(t){showView(t);drawNav(t);if(t==="home"){renderCategories();renderProducts()}if(t==="cart")renderCart()}
+function focusCategory(){switchTab("home");setTimeout(()=>$("tabs").scrollIntoView({behavior:"smooth",block:"center"}),150)}
+function renderCategories(){$("tabs").innerHTML=categories.map(c=>`<button onclick="selectCategory('${c}')" class="shrink-0 px-4 py-2 rounded-full text-xs font-bold transition-all ${c===activeCategory?"bg-brand text-white shadow-sm":"bg-slate-50 text-slate-500 border border-slate-100"}">${c}</button>`).join("")}
+function selectCategory(c){activeCategory=c;renderCategories();renderProducts()}
+function resetFilter(){activeCategory="Semua";$("q").value="";renderCategories();renderProducts();toast("Filter direset")}
+function renderProducts(){
+ const k=($("q").value||"").toLowerCase(),L=products.filter(p=>(activeCategory==="Semua"||p.category===activeCategory)&&(p.name+p.category).toLowerCase().includes(k));
+ $("cnt").textContent=L.length+" produk";
+ $("plist").innerHTML=L.length?L.map(p=>`<div onclick="openDetail(${p.id})" class="bg-white rounded-2xl p-3 border border-slate-100 shadow-soft flex gap-3.5 items-center cursor-pointer active:scale-[0.99]"><div class="w-24 h-24 rounded-2xl bg-gradient-to-br ${p.bg} flex items-center justify-center shrink-0 relative"><span class="text-4xl">${p.emoji}</span><span class="absolute top-1.5 left-1.5 bg-white/90 text-slate-700 text-[9px] font-bold px-1.5 py-0.5 rounded-full shadow-sm">${p.badge}</span></div><div class="flex-1 min-w-0"><div class="text-[11px] font-bold text-amber-500">★ <span class="text-slate-700">${p.rating}</span> <span class="text-slate-300 font-normal">• ${p.sold} terjual</span></div><h4 class="font-bold text-sm text-slate-900 truncate mt-0.5">${p.name}</h4><p class="text-[11px] text-slate-400 truncate">${p.weight}</p><p class="text-[10px] text-emerald-600 font-medium truncate">📍 ${p.location}</p><div class="flex items-center justify-between mt-2"><span class="font-extrabold text-sm text-slate-900">${rp(p.price)}</span><button onclick="event.stopPropagation();addToCart(${p.id})" class="bg-brand text-white text-[11px] font-bold px-3.5 py-1.5 rounded-full shadow-sm active:scale-95">+ Beli</button></div></div></div>`).join(""):`<div class="text-center py-12 bg-slate-50 rounded-3xl"><div class="text-4xl mb-2">🔍</div><p class="text-sm font-bold text-slate-700">Produk tidak ditemukan</p><p class="text-xs text-slate-400 mt-1">Coba kata kunci lain atau pilih kategori Semua</p></div>`}
+function openDetail(id){
+ const p=products.find(x=>x.id===id);if(!p)return;
+ $("dc").innerHTML=`<div class="flex items-center justify-between mb-4"><button onclick="switchTab('home')" aria-label="Kembali" class="w-10 h-10 rounded-full bg-slate-50 border border-slate-100 text-xl">‹</button><h2 class="text-base font-extrabold text-slate-900">Detail Produk</h2><button onclick="switchTab('cart')" aria-label="Keranjang" class="w-10 h-10 rounded-full bg-slate-50 border border-slate-100">🛒</button></div>
+ <div class="w-full h-56 rounded-3xl bg-gradient-to-br ${p.bg} flex items-center justify-center relative mb-4"><span class="text-8xl">${p.emoji}</span><span class="absolute bottom-3 right-3 bg-brand text-white text-[11px] font-bold px-3 py-1 rounded-full">Stok: ${p.stock}</span><span class="absolute top-3 left-3 bg-white/90 text-slate-800 text-[11px] font-bold px-3 py-1 rounded-full">${p.category}</span></div>
+ <div class="pb-4 border-b border-slate-100"><div class="flex items-center gap-1.5 mb-1"><span class="w-5 h-5 rounded-full bg-emerald-100 text-brand flex items-center justify-center text-[10px] font-bold">✓</span><span class="text-xs font-bold text-slate-600">Toko Slamet Jaya Tani</span></div><h1 class="text-xl font-extrabold text-slate-900 leading-snug">${p.name}</h1><p class="text-xs text-slate-400 mt-0.5">${p.weight} • 📍 ${p.location}</p></div>
+ <div class="flex items-center justify-between py-4"><div><span class="text-[11px] text-slate-400 block">Harga Satuan</span><span class="text-2xl font-extrabold text-brand">${rp(p.price)}</span></div><button onclick="addToCart(${p.id})" class="bg-brand text-white font-bold text-sm px-6 py-3 rounded-full shadow-card active:scale-95">+ Tambah Keranjang</button></div>
+ <div class="bg-slate-50 rounded-2xl p-4 mb-4"><h3 class="font-bold text-sm text-slate-900 mb-1.5">Tentang Produk</h3><p class="text-xs text-slate-600 leading-relaxed">${p.description}</p><h4 class="font-bold text-xs text-slate-900 mt-3 mb-1">Aturan Pakai / Penyimpanan</h4><p class="text-xs text-slate-600 leading-relaxed">${p.usage}</p></div>
+ <div><div class="flex items-center justify-between mb-3"><h3 class="font-bold text-sm text-slate-900">Ulasan Pembeli <span class="font-normal text-slate-400">(contoh)</span></h3><span class="text-xs font-bold text-amber-500">★ ${p.rating} / 5.0</span></div>
+ <div class="space-y-2.5"><div class="bg-white border border-slate-100 rounded-2xl p-3.5 shadow-soft"><div class="flex justify-between mb-1"><span class="text-xs font-bold text-slate-800">Pak Darto</span><span class="text-[11px] text-amber-500">★★★★★</span></div><p class="text-xs text-slate-500">Barang sesuai, pengemasan rapi dan cepat sampai.</p></div><div class="bg-white border border-slate-100 rounded-2xl p-3.5 shadow-soft"><div class="flex justify-between mb-1"><span class="text-xs font-bold text-slate-800">Bu Siti</span><span class="text-[11px] text-amber-500">★★★★★</span></div><p class="text-xs text-slate-500">Harga bersahabat, pelayanan ramah dan responsif.</p></div></div></div>`;
+ showView("detail");drawNav("home")}
+function addToCart(id){const p=products.find(x=>x.id===id),e=cart.find(x=>x.id===id);e?e.qty++:cart.push({...p,qty:1});save();drawNav(document.getElementById("view-cart").classList.contains("hidden")?"home":"cart");toast(p.name+" masuk keranjang")}
+function updateQty(id,d){const i=cart.find(x=>x.id===id);if(!i)return;i.qty+=d;if(i.qty<=0)cart=cart.filter(x=>x.id!==id);save();drawNav("cart");renderCart()}
+function removeItem(id){cart=cart.filter(x=>x.id!==id);save();drawNav("cart");renderCart()}
+function clearCart(){if(!cart.length)return;cart=[];save();drawNav("cart");renderCart();toast("Keranjang dikosongkan")}
+function renderCart(){
+ const c=$("cc");
+ if(!cart.length){c.innerHTML=`<div class="text-center py-14 bg-slate-50 rounded-3xl mt-4"><div class="text-5xl mb-3">🛒</div><h3 class="font-bold text-slate-800">Keranjang masih kosong</h3><p class="text-xs text-slate-400 mt-1 mb-5">Yuk pilih pupuk, obat, benih, atau alat tani!</p><button onclick="switchTab('home')" class="bg-brand text-white font-bold text-xs px-6 py-3 rounded-full shadow-card">Mulai Belanja</button></div>`;return}
+ const sub=cart.reduce((s,i)=>s+i.price*i.qty,0),n=cart.reduce((s,i)=>s+i.qty,0),inp="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2.5 text-xs focus:outline-none focus:ring-2 focus:ring-brand/30",lb="text-[11px] font-bold text-slate-600 block mb-1";
+ c.innerHTML=`<div class="space-y-3 mb-5">${cart.map(i=>`<div class="bg-white rounded-2xl p-3 border border-slate-100 shadow-soft flex items-center gap-3"><div class="w-16 h-16 rounded-xl bg-gradient-to-br ${i.bg} flex items-center justify-center text-3xl shrink-0">${i.emoji}</div><div class="flex-1 min-w-0"><h4 class="font-bold text-xs text-slate-900 truncate">${i.name}</h4><p class="text-[10px] text-slate-400">${i.weight}</p><div class="font-extrabold text-xs text-brand mt-1">${rp(i.price)}</div></div><div class="flex flex-col items-end gap-2"><button onclick="removeItem(${i.id})" aria-label="Hapus" class="text-[11px] text-slate-400">✕</button><div class="flex items-center gap-2 bg-slate-50 rounded-full px-2 py-1 border border-slate-100"><button onclick="updateQty(${i.id},-1)" class="w-5 h-5 rounded-full bg-white font-bold text-xs shadow-sm">−</button><span class="text-xs font-bold w-4 text-center">${i.qty}</span><button onclick="updateQty(${i.id},1)" class="w-5 h-5 rounded-full bg-brand text-white font-bold text-xs shadow-sm">+</button></div></div></div>`).join("")}</div>
+ <div class="bg-emerald-50/70 rounded-2xl p-4 border border-emerald-100 mb-5"><div class="flex justify-between text-xs text-slate-600 mb-1.5"><span>Subtotal (${n} barang)</span><span class="font-bold">${rp(sub)}</span></div><div class="flex justify-between text-xs text-slate-600 mb-2"><span>Ongkir Lokal</span><span class="font-bold text-brand">${sub>=150000?"Gratis":"Menyesuaikan"}</span></div><div class="flex justify-between text-sm font-extrabold text-slate-900 pt-2 border-t border-emerald-200/70"><span>Total Perkiraan</span><span class="text-brand">${rp(sub)}</span></div></div>
+ <form onsubmit="checkout(event)" class="space-y-3 bg-white border border-slate-100 rounded-3xl p-4 shadow-soft"><h3 class="font-bold text-sm text-slate-900">Data Pengiriman</h3>
+ <div><label class="${lb}">Nama Pembeli</label><input id="cn" required placeholder="Contoh: Pak Budi" class="${inp}"></div>
+ <div><label class="${lb}">No. HP / WhatsApp</label><input id="cp" type="tel" required placeholder="0812xxxxxxxx" class="${inp}"></div>
+ <div><label class="${lb}">Alamat Lengkap</label><textarea id="ca" rows="2" required placeholder="Dusun, Desa, RT/RW, Kecamatan" class="${inp}"></textarea></div>
+ <div><label class="${lb}">Catatan (Opsional)</label><input id="cx" placeholder="Contoh: Antar sore jam 4" class="${inp}"></div>
+ <button type="submit" class="mt-2 w-full bg-brand text-white font-bold py-3.5 rounded-full shadow-card text-sm active:scale-[0.98]">💬 Checkout via WhatsApp</button></form>`}
+function checkout(e){
+ e.preventDefault();
+ const sub=cart.reduce((s,i)=>s+i.price*i.qty,0),note=$("cx").value.trim();
+ let m="Halo *Toko Slamet Jaya Tani*, saya ingin memesan:\n\n";
+ cart.forEach((i,x)=>{m+=`${x+1}. ${i.name} (${i.qty}x) = ${rp(i.price*i.qty)}\n`});
+ m+=`\n*Total Perkiraan: ${rp(sub)}*\n\nNama: ${$("cn").value.trim()}\nNo. HP: ${$("cp").value.trim()}\nAlamat: ${$("ca").value.trim()}\n`+(note?`Catatan: ${note}\n`:"");
+ $("wal").href="https://wa.me/"+WA+"?text="+encodeURIComponent(m);
+ $("modal").classList.remove("hidden")}
+function closeModal(){$("modal").classList.add("hidden");cart=[];save();switchTab("home")}
+renderCategories();renderProducts();
+</script>
+</body>
+</html>
